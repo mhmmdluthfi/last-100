@@ -1,6 +1,6 @@
 import os
 
-LINE = "$38 for tomorrow's bus to my dad's town, $44 for shingles and nails to fix his leaking roof myself, $18 for coffee to share on his porch after \u2014 I never learned to say sorry out loud, but I can still show up with my hands."
+LINE = "$38 for tomorrow's bus to my dad's town, $44 for shingles and nails to patch his leaking roof myself, $18 for coffee on his porch after \u2014 I never said sorry for leaving, but I can climb up and fix the hole I left behind."
 
 
 def main():
